@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">FridgeTrack</string>
+    <string name="bottom_nav_fridge">Fridge</string>
+    <string name="bottom_nav_recipes">Recipes</string>
+    <string name="bottom_nav_shopping">Shopping</string>
+    <string name="bottom_nav_profile">Profile</string>
+
+    <string name="preferences_title">Your Preferences</string>
+    <string name="preferences_taste_profile_title">Taste profile</string>
+    <string name="preferences_notification_lead_time_title">Notification lead time: %1$d days</string>
+    <string name="preferences_notification_lead_time_desc">Remind me before products expire</string>
+    <string name="preferences_notifications_title">Notifications</string>
+    <string name="preferences_enable_expiry_notifications">Enable expiry notifications</string>
+    <string name="preferences_recipe_personalization_title">Recipe personalization</string>
+    <string name="preferences_preferred_cuisine_label">Preferred cuisine (e.g. Italian)</string>
+    <string name="preferences_allergies_label">Allergies (comma separated)</string>
+    <string name="preferences_disliked_ingredients_label">Disliked ingredients</string>
+    <string name="preferences_saving">Saving...</string>
+    <string name="preferences_save">Save Preferences</string>
+    <string name="preferences_cooking_skill_label">Cooking skill level</string>
+
+    <string name="skill_any">Any</string>
+    <string name="skill_beginner">Beginner</string>
+    <string name="skill_intermediate">Intermediate</string>
+    <string name="skill_advanced">Advanced</string>
+</resources>
